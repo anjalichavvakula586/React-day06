@@ -1,0 +1,14 @@
+.header-container {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header-container h1 {
+  font-size: 32px;
+  color: #183b56;
+}
+
+.header-container p {
+  color: #64748b;
+  font-size: 16px;
+}

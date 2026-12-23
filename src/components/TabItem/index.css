@@ -1,0 +1,18 @@
+.tab-item {
+  list-style-type: none;
+}
+
+.tab-button {
+  background-color: transparent;
+  border: 1px solid #64748b;
+  color: #334155;
+  padding: 10px 22px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.active-tab {
+  background-color: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
